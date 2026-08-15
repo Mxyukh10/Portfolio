@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mayukh Pravin — Portfolio</title>
+<meta name="description" content="Mayukh Pravin — CSE student building full-stack systems and AI-powered tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,wght@0,400;1,400;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="signal-canvas"></canvas>
+<div class="grid-overlay"></div>
+
+<nav class="nav">
+  <span class="nav-mark">MP</span>
+  <div class="nav-links">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <p class="eyebrow reveal">CSE STUDENT · PES UNIVERSITY, EC CAMPUS · 3RD YEAR</p>
+    <h1 class="name reveal">
+      <span class="name-sans">Mayukh</span>
+      <span class="name-serif">Pravin</span>
+    </h1>
+    <p class="tagline reveal">
+      Building software that turns raw <span class="accent">signal</span> into real
+      <span class="accent">interfaces</span> — from network packets to product decisions.
+    </p>
+  </section>
+
+  <!-- INFO STRIP -->
+  <section class="info reveal">
+    <div class="info-row">
+      <span class="info-label">UNIVERSITY</span>
+      <span class="info-value">PES University</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">DEGREE</span>
+      <span class="info-value">B.Tech, Computer Science Engineering</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">LOCATION</span>
+      <span class="info-value">Bengaluru, India</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="section-label reveal">01 / PROJECTS</p>
+
+    <a class="project reveal" href="https://github.com/Mxyukh10/studytrack" target="_blank" rel="noopener">
+      <div class="project-head">
+        <h3>StudyTrack</h3>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>SUPABASE</span><span>GOOGLE OAUTH</span><span>ANALYTICS DASHBOARD</span>
+      </div>
+      <p>A full-stack study tracker where students log sessions and see weekly trends, subject-wise
+        insights, productivity heatmaps and streaks. Includes a Pomodoro focus timer with automatic
+        logging, CSV export and Google-authenticated cloud sync across devices.</p>
+      <span class="project-link-text">github.com/Mxyukh10/studytrack →</span>
+    </a>
+
+    <button class="project reveal" type="button" data-project-modal="mockhire">
+      <div class="project-head">
+        <h3>MockHire AI</h3>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="tags">
+        <span>REACT + VITE</span><span>SUPABASE</span><span>GROQ · LLAMA 3.3 70B</span>
+      </div>
+      <p>An AI interview and resume coach for job seekers. Upload a resume for an ATS score and
+        improvement suggestions, then run role-specific mock interviews with question-by-question AI
+        scoring and feedback. Built solo — database schema to deployed UI. Currently being deployed —
+        live link coming soon.</p>
+      <span class="project-link-text">Being deployed soon →</span>
+    </button>
+  </section>
+
+  <!-- COMING SOON MODAL -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <p class="modal-eyebrow">MOCKHIRE AI</p>
+      <h3 id="modal-title">Coming soon.</h3>
+      <p class="modal-body">This one's still being deployed — the live link and repo will go up here
+        as soon as it's ready.</p>
+      <button class="modal-close" type="button" id="modal-close">Close</button>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <p class="section-label reveal">02 / SKILLS</p>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <span class="skill-label">LANGUAGES</span>
+        <p>C · Python · JavaScript</p>
+      </div>
+      <div class="skill-group reveal">
+        <span class="skill-label">FRONTEND</span>
+        <p>HTML5 · CSS3 · React · Tailwind CSS</p>
+      </div>
+      <div class="skill-group reveal">
+        <span class="skill-label">BACKEND &amp; DATA</span>
+        <p>Supabase · PostgreSQL · Row Level Security · Groq API</p>
+      </div>
+      <div class="skill-group reveal">
+        <span class="skill-label">TOOLS</span>
+        <p>Git · GitHub · VS Code · Vercel · WSL2 / Ubuntu</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <h2 class="reveal">Let's <span class="accent-serif">build</span> something.</h2>
+
+    <div class="contact-links">
+      <a class="contact-row reveal" href="https://github.com/Mxyukh10" target="_blank" rel="noopener">
+        <span>GitHub</span><span class="project-arrow">↗</span>
+      </a>
+      <a class="contact-row reveal" href="https://www.linkedin.com/in/mayukhpravin/" target="_blank" rel="noopener">
+        <span>LinkedIn</span><span class="project-arrow">↗</span>
+      </a>
+      <a class="contact-row reveal" href="mailto:mayukhpravin2006@gmail.com">
+        <span>Email</span><span class="project-arrow">↗</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Mayukh Pravin — Bengaluru, India</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
