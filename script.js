@@ -19,26 +19,6 @@ window.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// ===== Coming-soon modal =====
-const modal = document.getElementById('project-modal');
-const modalCloseBtn = document.getElementById('modal-close');
-const modalTriggers = document.querySelectorAll('[data-project-modal]');
-
-function openModal() {
-  modal.hidden = false;
-  modalCloseBtn.focus();
-  document.body.style.overflow = 'hidden';
-}
-function closeModal() {
-  modal.hidden = true;
-  document.body.style.overflow = '';
-}
-
-modalTriggers.forEach(btn => btn.addEventListener('click', openModal));
-modalCloseBtn.addEventListener('click', closeModal);
-modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
-
 // ===== Ambient background canvas =====
 const canvas = document.getElementById('signal-canvas');
 const ctx = canvas.getContext('2d');

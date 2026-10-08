@@ -430,3 +430,11 @@ a:focus-visible, button:focus-visible{
 .modal-close:hover{
   background: rgba(43,114,196,0.12);
 }
+
+/* ===== Non-clickable project card (capstone) ===== */
+.project:first-of-type{ border-top: none; }
+.section-label + .project{ border-top: 1px solid var(--hairline); }
+
+.project-static{ cursor: default; }
+.project-static:hover{ padding-left: 0; background: none; }
+.project-static:hover h3{ color: var(--text); text-shadow: none; }
